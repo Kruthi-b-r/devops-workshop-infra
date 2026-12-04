@@ -40,6 +40,6 @@ variable "filePermission" { type = string }
 
 variable "instance_name" {
     description = "Name tag for the jenkins EC2 instance"
-    type        = String
+    type        = string
     default     = "workshop-jenkins"
  }
